@@ -9,3 +9,4 @@ email-validator
 pytest
 httpx
 dnspython
+sqlalchemy-libsql
