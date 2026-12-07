@@ -1,0 +1,32 @@
+startup,record,domain,status,provider,mx
+Sarvam AI,verified,sarvam.ai,mx_found,Google Workspace,smtp.google.com
+Gnani.ai,verified,gnani.ai,mx_found,Microsoft 365,gnani-ai.mail.protection.outlook.com
+Razorpay,verified,razorpay.com,mx_found,Google Workspace,aspmx.l.google.com; alt2.aspmx.l.google.com
+Postman,verified,postman.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Zerodha,unverified,zerodha.com,mx_found,Google Workspace,aspmx.l.google.com; alt2.aspmx.l.google.com
+Groww,unverified,groww.in,mx_found,Google Workspace,smtp.google.com; mailstream-bom.mxrecord.mx
+CRED,unverified,cred.club,mx_found,Google Workspace,smtp.google.com
+Cashfree Payments,unverified,cashfree.com,mx_found,Google Workspace,aspmx.l.google.com; smtp.google.com
+Physics Wallah,unverified,pw.live,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+upGrad,unverified,upgrad.com,unavailable,-,-
+Unacademy,unverified,unacademy.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Scaler,unverified,scaler.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Ather Energy,unverified,atherenergy.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Yulu,unverified,yulu.bike,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Chakr Innovation,unverified,-,no_website,-,-
+Log9 Materials,unverified,log9materials.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Hasura,unverified,hasura.io,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+BrowserStack,unverified,browserstack.com,mx_found,Google Workspace,smtp.google.com; aspmx.l.google.com
+Practo,unverified,practo.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+HealthifyMe,unverified,healthifyme.com,mx_found,Google Workspace,aspmx.l.google.com; alt2.aspmx.l.google.com
+Qure.ai,unverified,qure.ai,mx_found,Microsoft 365,qure-ai.mail.protection.outlook.com
+Wysa,unverified,wysa.com,mx_found,Google Workspace,aspmx.l.google.com; alt2.aspmx.l.google.com
+Dozee,unverified,-,no_website,-,-
+Ultrahuman,unverified,ultrahuman.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Yellow.ai,unverified,yellow.ai,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Haptik,unverified,haptik.ai,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Darwinbox,unverified,darwinbox.com,mx_found,Microsoft 365,darwinbox-com.mail.protection.outlook.com
+MoEngage,unverified,moengage.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Whatfix,unverified,whatfix.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Chargebee,unverified,chargebee.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
+Sprinto,unverified,sprinto.com,mx_found,Google Workspace,aspmx.l.google.com; alt1.aspmx.l.google.com
